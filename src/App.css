@@ -1,0 +1,28 @@
+
+
+
+body{
+    font-family: "Sora", sans-serif;
+    background-color: #EBF0F5;
+  }
+  
+  .cont{
+  
+    display: flex;
+    justify-content: center;
+    background-color:#EBF0F5;
+    margin-left: 140px;
+    
+  }
+  .left{
+    width:65%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+   
+  }
+  .right{
+    width: 25%;
+    margin-right: 30px;
+  }
+  

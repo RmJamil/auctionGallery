@@ -1,0 +1,109 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Leica M3 Camera",
+      "description": "A rare platinum necklace featuring exquisite diamonds, perfect for a timeless look.",
+      "currentBidPrice": "2500",
+      "timeLeft": "5 days 10 hours",
+      "bidsCount": 8,
+      "image": "https://i.postimg.cc/hGFQcXTd/Bid1-min.png"
+     
+    },
+    {
+      "id": 2,
+      "title": "1965 Gibson SG Standard Electric Guitar",
+      "description": "A classic vintage Rolex watch, known for its precision and timeless value.",
+      "currentBidPrice": "1200",
+      "timeLeft": "4 days 2 hours",
+      "bidsCount": 15,
+      "image": "https://i.postimg.cc/hjsXLMwL/Bid2-min.png"
+     
+    },
+    {
+      "id": 3,
+      "title": "Original Apple Macintosh 128K (1984)",
+      "description": "An elegant ring featuring a stunning sapphire surrounded by diamonds.",
+      "currentBidPrice": "1800",
+      "timeLeft": "3 days 4 hours",
+      "bidsCount": 22,
+      "image": "https://i.postimg.cc/kMVV6Nsb/Bid3-min.png"
+    
+    },
+    {
+      "id": 4,
+      "title": "Rolex Submariner 16610",
+      "description": "A rare, ancient Roman gold coin that is centuries old, ideal for collectors.",
+      "currentBidPrice": "7000",
+      "timeLeft": "2 days 6 hours",
+      "bidsCount": 10,
+      "image": "https://i.postimg.cc/xd0JcWpf/Bid4-min.png"
+  
+    },
+    {
+      "id": 5,
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "description": "An authentic Ming Dynasty porcelain vase, a masterpiece of ancient Chinese art.",
+      "currentBidPrice": "5000",
+      "timeLeft": "7 days",
+      "bidsCount": 5,
+      "image": "https://i.postimg.cc/Fz9NZ4cz/Bid5-min.png"
+  
+    },
+    {
+      "id": 6,
+      "title": "Mid-Century Modern Eames Lounge Chair",
+      "description": "Elegant earrings featuring stunning Burmese rubies, known for their deep, rich color.",
+      "currentBidPrice": "1500",
+      "timeLeft": "5 days 3 hours",
+      "bidsCount": 18,
+      "image": "https://i.postimg.cc/FztD5rGF/Bid6-min.png"
+      
+    },
+    {
+      "id": 7,
+      "title": "Patek Philippe Grand Complications Watch",
+      "description": "A luxurious watch from Patek Philippe with grand complications, a rare collector's item.",
+      "currentBidPrice": "1000",
+      "timeLeft": "6 days 2 hours",
+      "bidsCount": 10,
+      "image": "https://i.postimg.cc/Cxj0W5N5/Bid7-min.png"
+    
+    },
+     {
+        "id": 8,
+        "title": "Cartier Diamond Love Bracelet",
+        "description": "An iconic piece from Cartier, this 18k white gold bracelet is encrusted with brilliant-cut diamonds.",
+        "currentBidPrice": "5000",
+        "timeLeft": "3 days 12 hours",
+        "bidsCount": 30,
+        "image": "https://i.postimg.cc/vmt3RFyx/m8.jpg"
+      },
+      {
+        "id":9,
+        "title": "Tiffany & Co. Sapphire Drop Earrings",
+        "description": "Elegant platinum earrings featuring vivid blue sapphires and round brilliant diamonds.",
+        "currentBidPrice": "4200",
+        "timeLeft": "4 days 6 hours",
+        "bidsCount": 22,
+        "image": "https://i.postimg.cc/wMZk59XZ/m9.jpg"
+      },
+      {
+        "id": 10,
+        "title": "Van Cleef & Arpels Alhambra Necklace",
+        "description": "A timeless Van Cleef creation featuring mother-of-pearl motifs and yellow gold details.",
+        "currentBidPrice": "4600",
+        "timeLeft": "2 days 9 hours",
+        "bidsCount": 27,
+        "image": "https://i.postimg.cc/qvfLzMMC/m10.webp"
+      },
+      {
+        "id":11,
+        "title": "Bulgari Serpenti Viper Ring",
+        "description": "Striking design in 18k rose gold, the Serpenti ring is accented with pavé-set diamonds.",
+        "currentBidPrice": "3100",
+        "timeLeft": "1 day 22 hours",
+        "bidsCount": 18,
+        "image": "https://i.postimg.cc/Ls233CP9/m11.jpg"
+      }
+  
+    ]
